@@ -1,0 +1,57 @@
+/* RESET CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #a0eaf1;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-size: 130px;
+    font-family: sans-serif;
+    font-weight: 900;
+}
+
+h2 {
+    font-size: 55px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 120;
+    text-align: center;
+}
+
+.destaque {
+    background-color: cadetblue;
+    color: #fff;
+    padding: 12px 32px;
+    transition: 1s;
+}
+
+.destaque:hover {
+    padding: 12px 64px;
+}
+
+img {
+    width: 120px;
+
+}
+
+div {
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    justify-content: space-around;
+    gap: 16px;
+
+}
+
+main {
+    display: ruby-text-container;
+    flex-direction: column;
+    gap: 32px;
+}
