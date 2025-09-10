@@ -29,7 +29,6 @@ h2 {
 .destaque {
     background-color: cadetblue;
     color: #fff;
-    padding: 12px 32px;
     transition: 1s;
 }
 
@@ -44,10 +43,9 @@ img {
 
 div {
     display: flex;
+    align-items: center;
     background-color: rgb(255, 255, 255);
     justify-content: space-around;
-    gap: 16px;
-
 }
 
 main {
